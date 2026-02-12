@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For Juddie ❤️</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            text-align: center;
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #ffdde1, #ee9ca7);
+            margin: 0;
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .container {
+            margin-top: 120px;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 38px;
+            color: #b30059;
+        }
+
+        p {
+            font-size: 20px;
+            color: #4d004d;
+            max-width: 600px;
+            margin: 20px auto;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            margin: 20px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #yesBtn {
+            background-color: #ff3366;
+            color: white;
+        }
+
+        #yesBtn:hover {
+            background-color: #e6005c;
+        }
+
+        #noBtn {
+            background-color: #999;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Juddie ❤️</h1>
+
+    <p>
+        From the moment you came into my life, everything felt softer,
+        warmer, and more beautiful.  
+        You are not just special to me… you are my peace, my happiness,
+        and my favorite person in this world.
+    </p>
+
+    <p>
+        So I have one simple but very important question…
+    </p>
+
+    <h1>Will you be my Valentine? 💖</h1>
+
+    <button id="yesBtn" onclick="yesClicked()">Yes, Peter 😍</button>
+    <button id="noBtn" onmouseover="moveButton()">No 🙈</button>
+</div>
+
+<script>
+    function yesClicked() {
+        document.body.innerHTML = `
+            <div style="margin-top:150px; text-align:center;">
+                <h1 style="color:#b30059;">I love you, Juddie ❤️</h1>
+                <p style="font-size:22px;">
+                    You just made me the happiest man alive.  
+                    I promise to always choose you, appreciate you,
+                    and care for you.
+                </p>
+            </div>
+        `;
+    }
+
+    function moveButton() {
+        var button = document.getElementById("noBtn");
+        var x = Math.random() * (window.innerWidth - 100);
+        var y = Math.random() * (window.innerHeight - 50);
+        button.style.left = x + "px";
+        button.style.top = y + "px";
+    }
+</script>
+
+</body>
+      </html>
